@@ -1,0 +1,59 @@
+%-*- coding: UTF-8 -*-
+% Reading_notes.tex
+% 读书笔记
+\documentclass[UTF8]{ctexart}
+\setlength\paperheight{297mm}
+\setlength\paperwidth{210mm}
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{indentfirst}
+\usepackage{tikz}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{enumerate}
+\usepackage{inconsolata}
+\usepackage{tablefootnote}
+\usepackage{cite}
+\usepackage{tabularx}
+\usepackage{array}
+
+\lstset{
+    basicstyle=\small,
+    columns=fixed,       
+    numbers=left,                                        % 在左侧显示行号
+    frame=none,                                          % 不显示背景边框
+    xleftmargin=2em,                                     % 设置行前缩进
+    breaklines=true,                                     % 设置代码自动换行
+    breakatwhitespace=true,                              % 设置代码自动换行位置
+    backgroundcolor=\color[RGB]{245,245,244},            % 设定背景颜色
+    keywordstyle=\color[RGB]{40,40,255},                 % 设定关键字颜色
+    numberstyle=\footnotesize\color{darkgray},           % 设定行号格式
+    commentstyle=\it\color[RGB]{13,96,156},              % 设置代码注释的格式
+    stringstyle=\rmfamily\slshape\color[RGB]{128,0,0},   % 设置字符串格式
+    showstringspaces=false,                              % 不显示字符串中的空格
+%    language=c++,                                        % 设置语言
+}    
+\geometry{left=1.5cm,right=1.5cm,top=2cm,bottom=2cm}
+
+\title{参考资料}
+\author{HcZhu}
+
+\bibliographystyle{plain}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+原始参考资料集
+\end{abstract}
+\tableofcontents %输出目录
+
+\newpage
+
+\input{components/jia}
+%\input{components/shangye}
+%\input{components/zhouhongyi}
+
+
+\end{document}
